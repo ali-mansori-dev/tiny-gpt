@@ -1,0 +1,8 @@
+The sky is blue.
+The sun is bright.
+I love programming.
+Python is a programming language.
+Machine learning is interesting.
+Deep learning uses neural networks.
+The sky is beautiful.
+Python is useful for developers.
